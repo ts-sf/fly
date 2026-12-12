@@ -2,9 +2,9 @@
 ####################################
 # 创建者: https://github.com/ts-sf/fly
 # 客户端: Clash
-# 创建时间: 2026-12-11 16:32:03
+# 创建时间: 2026-12-12 09:58:43
 # 使用模版: V2RaySE 默认模版
-# 节点数量：18
+# 节点数量：40
 ####################################
 #
 mixed-port: 7890
@@ -12,24 +12,46 @@ allow-lan: true
 log-level: info
 external-controller: 0.0.0.0:9090
 proxies:
-  - {"name":"US7 20.4MB/s","type":"vmess","server":"84.17.41.2","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US36 222.4KB/s","type":"vmess","server":"141.193.213.21","port":8443,"cipher":"auto","uuid":"bd67fcd2-ec34-40a6-aac6-67731f2d7011","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"matrix.phonicsindia.mobi"}}}
-  - {"name":"US38 4.0MB/s","type":"vmess","server":"38.91.107.49","port":18000,"cipher":"none","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"🇳🇿NZ新西兰 20.9MB/s","type":"ss","server":"202.50.253.18","port":19999,"cipher":"aes-256-gcm","alterId":0,"tls":true,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","skip-cert-verify":true}
-  - {"name":"未知329 298.0KB/s","type":"vmess","server":"57.129.132.223","port":80,"cipher":"auto","uuid":"a25cbf11-2908-4a1b-a3a8-9a571777dca3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess/","headers":{"host":"google.com"}}}
-  - {"name":"未知405 44.3MB/s","type":"vmess","server":"67.220.95.3","port":18000,"cipher":"aes-128-gcm","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知504 70.5MB/s","type":"vmess","server":"38.110.1.246","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知634 193.7KB/s","type":"vmess","server":"162.159.140.245","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"🇳🇿NZ新西兰2 18.3MB/s","type":"ss","server":"202.50.253.72","port":19999,"cipher":"aes-256-gcm","alterId":0,"tls":true,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","skip-cert-verify":true}
-  - {"name":"US279 556.6KB/s","type":"vmess","server":"172.245.106.236","port":23567,"cipher":"auto","uuid":"94b804fa-f7f0-4105-9544-ec667c876bee","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知906 4.6MB/s","type":"vmess","server":"134.195.196.211","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知907 4.1MB/s","type":"vmess","server":"23.162.200.198","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US356 802.2KB/s","type":"vmess","server":"104.21.80.180","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
-  - {"name":"US373 435.2KB/s","type":"vmess","server":"104.17.0.1","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知1056 4.5MB/s","type":"vmess","server":"188.114.96.3","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
-  - {"name":"🇯🇵JP日本 250.0KB/s","type":"trojan","server":"sclass-c2.catcat321.com","port":20003,"alterId":0,"tls":true,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","sni":"hk.catxstar.com","skip-cert-verify":true,"udp":true}
-  - {"name":"US393 382.6KB/s","type":"vmess","server":"news.zoom.us","port":8443,"cipher":"auto","uuid":"bd67fcd2-ec34-40a6-aac6-67731f2d7011","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"matrix.phonicsindia.mobi"}}}
-  - {"name":"US395 256.8KB/s","type":"vmess","server":"chatgpt.com","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US5 291.1KB/s","type":"vmess","server":"172.67.187.145","port":80,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"未知22 313.1KB/s","type":"vmess","server":"188.114.96.3","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"US17 3.0MB/s","type":"vmess","server":"67.220.95.3","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US30 268.4KB/s","type":"vmess","server":"104.21.7.133","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"US53 46.7KB/s","type":"vmess","server":"chatgpt.com","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US55 9.4MB/s","type":"vmess","server":"172.245.106.236","port":23567,"cipher":"auto","uuid":"94b804fa-f7f0-4105-9544-ec667c876bee","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"🇳🇿NZ新西兰 2.3MB/s","type":"ss","server":"202.50.253.18","port":19999,"cipher":"aes-256-gcm","alterId":0,"tls":true,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","skip-cert-verify":true}
+  - {"name":"未知283 47.7MB/s","type":"vmess","server":"23.162.200.198","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US74 995.4KB/s","type":"vmess","server":"104.21.57.84","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US78 1.5MB/s","type":"vmess","server":"news.zoom.us","port":8443,"cipher":"auto","uuid":"bd67fcd2-ec34-40a6-aac6-67731f2d7011","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"matrix.phonicsindia.mobi"}}}
+  - {"name":"US82 55.8KB/s","type":"vmess","server":"104.18.0.181","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US83 1.6MB/s","type":"vmess","server":"104.26.0.1","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"US91 1.0MB/s","type":"vmess","server":"141.193.213.21","port":8443,"cipher":"auto","uuid":"bd67fcd2-ec34-40a6-aac6-67731f2d7011","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"matrix.phonicsindia.mobi"}}}
+  - {"name":"US96 22.9MB/s","type":"vmess","server":"84.17.41.2","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US103 1.6MB/s","type":"vmess","server":"cf.877771.xyz","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"US111 733.9KB/s","type":"vmess","server":"172.67.161.144","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US113 699.4KB/s","type":"vmess","server":"172.67.152.183","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"US114 69.4KB/s","type":"vmess","server":"172.67.84.174","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US130 8.2MB/s","type":"vmess","server":"169.197.142.22","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US143 175.1KB/s","type":"vmess","server":"104.24.0.1","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US147 1.6MB/s","type":"vmess","server":"172.64.229.21","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"US156 1.9MB/s","type":"vmess","server":"172.66.203.67","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"未知532 59.3MB/s","type":"vmess","server":"38.110.1.246","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US171 558.3KB/s","type":"vmess","server":"188.114.99.137","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US183 957.5KB/s","type":"vmess","server":"104.16.0.1","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"🇯🇵JP日本 743.6KB/s","type":"trojan","server":"sclass-c2.catcat321.com","port":20003,"alterId":0,"tls":true,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","sni":"hk.catxstar.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇳🇿NZ新西兰2 2.2MB/s","type":"ss","server":"202.50.253.63","port":19999,"cipher":"aes-256-gcm","alterId":0,"tls":true,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","skip-cert-verify":true}
+  - {"name":"未知700 742.9KB/s","type":"vmess","server":"188.114.97.3","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"未知728 11.0MB/s","type":"vmess","server":"134.195.196.211","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US234 767.2KB/s","type":"vmess","server":"104.17.0.1","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"未知768 5.6MB/s","type":"vmess","server":"23.165.200.150","port":52080,"cipher":"auto","uuid":"672cdade-bb05-4c86-b578-e5d09b79524a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US258 1.6MB/s","type":"vmess","server":"cf.0sm.com","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"未知832 4.1MB/s","type":"vmess","server":"38.91.107.49","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US276 203.3KB/s","type":"vmess","server":"104.18.19.2","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US285 251.9KB/s","type":"vmess","server":"172.64.80.1","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US302 412.7KB/s","type":"vmess","server":"104.17.77.77","port":8443,"cipher":"none","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US316 1.0MB/s","type":"vmess","server":"141.193.213.20","port":8443,"cipher":"auto","uuid":"bd67fcd2-ec34-40a6-aac6-67731f2d7011","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"matrix.phonicsindia.mobi"}}}
+  - {"name":"未知1009 874.1KB/s","type":"vmess","server":"149.88.23.202","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US368 1.6MB/s","type":"vmess","server":"cf.090227.xyz","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"未知1078 6.1MB/s","type":"vmess","server":"178.105.180.142","port":4443,"cipher":"auto","uuid":"b99e21ea-def6-4645-ae5b-a304f906f32b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
 
 proxy-groups:
   - name: 🚀 节点选择
@@ -37,24 +59,46 @@ proxy-groups:
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - US7 20.4MB/s
-      - US36 222.4KB/s
-      - US38 4.0MB/s
-      - 🇳🇿NZ新西兰 20.9MB/s
-      - 未知329 298.0KB/s
-      - 未知405 44.3MB/s
-      - 未知504 70.5MB/s
-      - 未知634 193.7KB/s
-      - 🇳🇿NZ新西兰2 18.3MB/s
-      - US279 556.6KB/s
-      - 未知906 4.6MB/s
-      - 未知907 4.1MB/s
-      - US356 802.2KB/s
-      - US373 435.2KB/s
-      - 未知1056 4.5MB/s
-      - 🇯🇵JP日本 250.0KB/s
-      - US393 382.6KB/s
-      - US395 256.8KB/s
+      - US5 291.1KB/s
+      - 未知22 313.1KB/s
+      - US17 3.0MB/s
+      - US30 268.4KB/s
+      - US53 46.7KB/s
+      - US55 9.4MB/s
+      - 🇳🇿NZ新西兰 2.3MB/s
+      - 未知283 47.7MB/s
+      - US74 995.4KB/s
+      - US78 1.5MB/s
+      - US82 55.8KB/s
+      - US83 1.6MB/s
+      - US91 1.0MB/s
+      - US96 22.9MB/s
+      - US103 1.6MB/s
+      - US111 733.9KB/s
+      - US113 699.4KB/s
+      - US114 69.4KB/s
+      - US130 8.2MB/s
+      - US143 175.1KB/s
+      - US147 1.6MB/s
+      - US156 1.9MB/s
+      - 未知532 59.3MB/s
+      - US171 558.3KB/s
+      - US183 957.5KB/s
+      - 🇯🇵JP日本 743.6KB/s
+      - 🇳🇿NZ新西兰2 2.2MB/s
+      - 未知700 742.9KB/s
+      - 未知728 11.0MB/s
+      - US234 767.2KB/s
+      - 未知768 5.6MB/s
+      - US258 1.6MB/s
+      - 未知832 4.1MB/s
+      - US276 203.3KB/s
+      - US285 251.9KB/s
+      - US302 412.7KB/s
+      - US316 1.0MB/s
+      - 未知1009 874.1KB/s
+      - US368 1.6MB/s
+      - 未知1078 6.1MB/s
 
   - name: ♻️ 自动选择
     type: url-test
@@ -62,24 +106,46 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - US7 20.4MB/s
-      - US36 222.4KB/s
-      - US38 4.0MB/s
-      - 🇳🇿NZ新西兰 20.9MB/s
-      - 未知329 298.0KB/s
-      - 未知405 44.3MB/s
-      - 未知504 70.5MB/s
-      - 未知634 193.7KB/s
-      - 🇳🇿NZ新西兰2 18.3MB/s
-      - US279 556.6KB/s
-      - 未知906 4.6MB/s
-      - 未知907 4.1MB/s
-      - US356 802.2KB/s
-      - US373 435.2KB/s
-      - 未知1056 4.5MB/s
-      - 🇯🇵JP日本 250.0KB/s
-      - US393 382.6KB/s
-      - US395 256.8KB/s
+      - US5 291.1KB/s
+      - 未知22 313.1KB/s
+      - US17 3.0MB/s
+      - US30 268.4KB/s
+      - US53 46.7KB/s
+      - US55 9.4MB/s
+      - 🇳🇿NZ新西兰 2.3MB/s
+      - 未知283 47.7MB/s
+      - US74 995.4KB/s
+      - US78 1.5MB/s
+      - US82 55.8KB/s
+      - US83 1.6MB/s
+      - US91 1.0MB/s
+      - US96 22.9MB/s
+      - US103 1.6MB/s
+      - US111 733.9KB/s
+      - US113 699.4KB/s
+      - US114 69.4KB/s
+      - US130 8.2MB/s
+      - US143 175.1KB/s
+      - US147 1.6MB/s
+      - US156 1.9MB/s
+      - 未知532 59.3MB/s
+      - US171 558.3KB/s
+      - US183 957.5KB/s
+      - 🇯🇵JP日本 743.6KB/s
+      - 🇳🇿NZ新西兰2 2.2MB/s
+      - 未知700 742.9KB/s
+      - 未知728 11.0MB/s
+      - US234 767.2KB/s
+      - 未知768 5.6MB/s
+      - US258 1.6MB/s
+      - 未知832 4.1MB/s
+      - US276 203.3KB/s
+      - US285 251.9KB/s
+      - US302 412.7KB/s
+      - US316 1.0MB/s
+      - 未知1009 874.1KB/s
+      - US368 1.6MB/s
+      - 未知1078 6.1MB/s
 
   - name: 🌍 国外媒体
     type: select
@@ -87,96 +153,184 @@ proxy-groups:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - US7 20.4MB/s
-      - US36 222.4KB/s
-      - US38 4.0MB/s
-      - 🇳🇿NZ新西兰 20.9MB/s
-      - 未知329 298.0KB/s
-      - 未知405 44.3MB/s
-      - 未知504 70.5MB/s
-      - 未知634 193.7KB/s
-      - 🇳🇿NZ新西兰2 18.3MB/s
-      - US279 556.6KB/s
-      - 未知906 4.6MB/s
-      - 未知907 4.1MB/s
-      - US356 802.2KB/s
-      - US373 435.2KB/s
-      - 未知1056 4.5MB/s
-      - 🇯🇵JP日本 250.0KB/s
-      - US393 382.6KB/s
-      - US395 256.8KB/s
+      - US5 291.1KB/s
+      - 未知22 313.1KB/s
+      - US17 3.0MB/s
+      - US30 268.4KB/s
+      - US53 46.7KB/s
+      - US55 9.4MB/s
+      - 🇳🇿NZ新西兰 2.3MB/s
+      - 未知283 47.7MB/s
+      - US74 995.4KB/s
+      - US78 1.5MB/s
+      - US82 55.8KB/s
+      - US83 1.6MB/s
+      - US91 1.0MB/s
+      - US96 22.9MB/s
+      - US103 1.6MB/s
+      - US111 733.9KB/s
+      - US113 699.4KB/s
+      - US114 69.4KB/s
+      - US130 8.2MB/s
+      - US143 175.1KB/s
+      - US147 1.6MB/s
+      - US156 1.9MB/s
+      - 未知532 59.3MB/s
+      - US171 558.3KB/s
+      - US183 957.5KB/s
+      - 🇯🇵JP日本 743.6KB/s
+      - 🇳🇿NZ新西兰2 2.2MB/s
+      - 未知700 742.9KB/s
+      - 未知728 11.0MB/s
+      - US234 767.2KB/s
+      - 未知768 5.6MB/s
+      - US258 1.6MB/s
+      - 未知832 4.1MB/s
+      - US276 203.3KB/s
+      - US285 251.9KB/s
+      - US302 412.7KB/s
+      - US316 1.0MB/s
+      - 未知1009 874.1KB/s
+      - US368 1.6MB/s
+      - 未知1078 6.1MB/s
 
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - US7 20.4MB/s
-      - US36 222.4KB/s
-      - US38 4.0MB/s
-      - 🇳🇿NZ新西兰 20.9MB/s
-      - 未知329 298.0KB/s
-      - 未知405 44.3MB/s
-      - 未知504 70.5MB/s
-      - 未知634 193.7KB/s
-      - 🇳🇿NZ新西兰2 18.3MB/s
-      - US279 556.6KB/s
-      - 未知906 4.6MB/s
-      - 未知907 4.1MB/s
-      - US356 802.2KB/s
-      - US373 435.2KB/s
-      - 未知1056 4.5MB/s
-      - 🇯🇵JP日本 250.0KB/s
-      - US393 382.6KB/s
-      - US395 256.8KB/s
+      - US5 291.1KB/s
+      - 未知22 313.1KB/s
+      - US17 3.0MB/s
+      - US30 268.4KB/s
+      - US53 46.7KB/s
+      - US55 9.4MB/s
+      - 🇳🇿NZ新西兰 2.3MB/s
+      - 未知283 47.7MB/s
+      - US74 995.4KB/s
+      - US78 1.5MB/s
+      - US82 55.8KB/s
+      - US83 1.6MB/s
+      - US91 1.0MB/s
+      - US96 22.9MB/s
+      - US103 1.6MB/s
+      - US111 733.9KB/s
+      - US113 699.4KB/s
+      - US114 69.4KB/s
+      - US130 8.2MB/s
+      - US143 175.1KB/s
+      - US147 1.6MB/s
+      - US156 1.9MB/s
+      - 未知532 59.3MB/s
+      - US171 558.3KB/s
+      - US183 957.5KB/s
+      - 🇯🇵JP日本 743.6KB/s
+      - 🇳🇿NZ新西兰2 2.2MB/s
+      - 未知700 742.9KB/s
+      - 未知728 11.0MB/s
+      - US234 767.2KB/s
+      - 未知768 5.6MB/s
+      - US258 1.6MB/s
+      - 未知832 4.1MB/s
+      - US276 203.3KB/s
+      - US285 251.9KB/s
+      - US302 412.7KB/s
+      - US316 1.0MB/s
+      - 未知1009 874.1KB/s
+      - US368 1.6MB/s
+      - 未知1078 6.1MB/s
 
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - US7 20.4MB/s
-      - US36 222.4KB/s
-      - US38 4.0MB/s
-      - 🇳🇿NZ新西兰 20.9MB/s
-      - 未知329 298.0KB/s
-      - 未知405 44.3MB/s
-      - 未知504 70.5MB/s
-      - 未知634 193.7KB/s
-      - 🇳🇿NZ新西兰2 18.3MB/s
-      - US279 556.6KB/s
-      - 未知906 4.6MB/s
-      - 未知907 4.1MB/s
-      - US356 802.2KB/s
-      - US373 435.2KB/s
-      - 未知1056 4.5MB/s
-      - 🇯🇵JP日本 250.0KB/s
-      - US393 382.6KB/s
-      - US395 256.8KB/s
+      - US5 291.1KB/s
+      - 未知22 313.1KB/s
+      - US17 3.0MB/s
+      - US30 268.4KB/s
+      - US53 46.7KB/s
+      - US55 9.4MB/s
+      - 🇳🇿NZ新西兰 2.3MB/s
+      - 未知283 47.7MB/s
+      - US74 995.4KB/s
+      - US78 1.5MB/s
+      - US82 55.8KB/s
+      - US83 1.6MB/s
+      - US91 1.0MB/s
+      - US96 22.9MB/s
+      - US103 1.6MB/s
+      - US111 733.9KB/s
+      - US113 699.4KB/s
+      - US114 69.4KB/s
+      - US130 8.2MB/s
+      - US143 175.1KB/s
+      - US147 1.6MB/s
+      - US156 1.9MB/s
+      - 未知532 59.3MB/s
+      - US171 558.3KB/s
+      - US183 957.5KB/s
+      - 🇯🇵JP日本 743.6KB/s
+      - 🇳🇿NZ新西兰2 2.2MB/s
+      - 未知700 742.9KB/s
+      - 未知728 11.0MB/s
+      - US234 767.2KB/s
+      - 未知768 5.6MB/s
+      - US258 1.6MB/s
+      - 未知832 4.1MB/s
+      - US276 203.3KB/s
+      - US285 251.9KB/s
+      - US302 412.7KB/s
+      - US316 1.0MB/s
+      - 未知1009 874.1KB/s
+      - US368 1.6MB/s
+      - 未知1078 6.1MB/s
 
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - US7 20.4MB/s
-      - US36 222.4KB/s
-      - US38 4.0MB/s
-      - 🇳🇿NZ新西兰 20.9MB/s
-      - 未知329 298.0KB/s
-      - 未知405 44.3MB/s
-      - 未知504 70.5MB/s
-      - 未知634 193.7KB/s
-      - 🇳🇿NZ新西兰2 18.3MB/s
-      - US279 556.6KB/s
-      - 未知906 4.6MB/s
-      - 未知907 4.1MB/s
-      - US356 802.2KB/s
-      - US373 435.2KB/s
-      - 未知1056 4.5MB/s
-      - 🇯🇵JP日本 250.0KB/s
-      - US393 382.6KB/s
-      - US395 256.8KB/s
+      - US5 291.1KB/s
+      - 未知22 313.1KB/s
+      - US17 3.0MB/s
+      - US30 268.4KB/s
+      - US53 46.7KB/s
+      - US55 9.4MB/s
+      - 🇳🇿NZ新西兰 2.3MB/s
+      - 未知283 47.7MB/s
+      - US74 995.4KB/s
+      - US78 1.5MB/s
+      - US82 55.8KB/s
+      - US83 1.6MB/s
+      - US91 1.0MB/s
+      - US96 22.9MB/s
+      - US103 1.6MB/s
+      - US111 733.9KB/s
+      - US113 699.4KB/s
+      - US114 69.4KB/s
+      - US130 8.2MB/s
+      - US143 175.1KB/s
+      - US147 1.6MB/s
+      - US156 1.9MB/s
+      - 未知532 59.3MB/s
+      - US171 558.3KB/s
+      - US183 957.5KB/s
+      - 🇯🇵JP日本 743.6KB/s
+      - 🇳🇿NZ新西兰2 2.2MB/s
+      - 未知700 742.9KB/s
+      - 未知728 11.0MB/s
+      - US234 767.2KB/s
+      - 未知768 5.6MB/s
+      - US258 1.6MB/s
+      - 未知832 4.1MB/s
+      - US276 203.3KB/s
+      - US285 251.9KB/s
+      - US302 412.7KB/s
+      - US316 1.0MB/s
+      - 未知1009 874.1KB/s
+      - US368 1.6MB/s
+      - 未知1078 6.1MB/s
 
   - name: 🎯 全球直连
     type: select
@@ -200,24 +354,46 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - US7 20.4MB/s
-      - US36 222.4KB/s
-      - US38 4.0MB/s
-      - 🇳🇿NZ新西兰 20.9MB/s
-      - 未知329 298.0KB/s
-      - 未知405 44.3MB/s
-      - 未知504 70.5MB/s
-      - 未知634 193.7KB/s
-      - 🇳🇿NZ新西兰2 18.3MB/s
-      - US279 556.6KB/s
-      - 未知906 4.6MB/s
-      - 未知907 4.1MB/s
-      - US356 802.2KB/s
-      - US373 435.2KB/s
-      - 未知1056 4.5MB/s
-      - 🇯🇵JP日本 250.0KB/s
-      - US393 382.6KB/s
-      - US395 256.8KB/s
+      - US5 291.1KB/s
+      - 未知22 313.1KB/s
+      - US17 3.0MB/s
+      - US30 268.4KB/s
+      - US53 46.7KB/s
+      - US55 9.4MB/s
+      - 🇳🇿NZ新西兰 2.3MB/s
+      - 未知283 47.7MB/s
+      - US74 995.4KB/s
+      - US78 1.5MB/s
+      - US82 55.8KB/s
+      - US83 1.6MB/s
+      - US91 1.0MB/s
+      - US96 22.9MB/s
+      - US103 1.6MB/s
+      - US111 733.9KB/s
+      - US113 699.4KB/s
+      - US114 69.4KB/s
+      - US130 8.2MB/s
+      - US143 175.1KB/s
+      - US147 1.6MB/s
+      - US156 1.9MB/s
+      - 未知532 59.3MB/s
+      - US171 558.3KB/s
+      - US183 957.5KB/s
+      - 🇯🇵JP日本 743.6KB/s
+      - 🇳🇿NZ新西兰2 2.2MB/s
+      - 未知700 742.9KB/s
+      - 未知728 11.0MB/s
+      - US234 767.2KB/s
+      - 未知768 5.6MB/s
+      - US258 1.6MB/s
+      - 未知832 4.1MB/s
+      - US276 203.3KB/s
+      - US285 251.9KB/s
+      - US302 412.7KB/s
+      - US316 1.0MB/s
+      - 未知1009 874.1KB/s
+      - US368 1.6MB/s
+      - 未知1078 6.1MB/s
 
 
 rules:
