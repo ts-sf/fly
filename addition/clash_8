@@ -2,9 +2,9 @@
 ####################################
 # 创建者: https://github.com/ts-sf/fly
 # 客户端: Clash
-# 创建时间: 2026-12-15 13:30:47
+# 创建时间: 2026-12-16 12:13:53
 # 使用模版: V2RaySE 默认模版
-# 节点数量：6
+# 节点数量：11
 ####################################
 #
 mixed-port: 7890
@@ -12,12 +12,17 @@ allow-lan: true
 log-level: info
 external-controller: 0.0.0.0:9090
 proxies:
-  - {"name":"未知1133","type":"vmess","server":"57.131.168.202","port":53183,"cipher":"auto","uuid":"2cb092f6-d62c-4e8c-a9f2-db9d46f42de7","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知1134","type":"vmess","server":"78.154.103.45","port":11901,"cipher":"auto","uuid":"1e9edd93-f160-4a4a-b369-2e5194b1932a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/Telegram=@AmyraxVPN","headers":{"host":"78.154.103.45"}}}
-  - {"name":"未知1135","type":"vmess","server":"85.215.41.19","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知1136","type":"vmess","server":"de01-ws94.drhomes.ir","port":8080,"cipher":"auto","uuid":"e4f17f20-49a1-43b3-83fc-29b2ed37055a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess-notls-45ba89830086","headers":{"host":"ws94-test.drhomes.ir"}}}
-  - {"name":"未知1137","type":"vmess","server":"13.140.91.129","port":56268,"cipher":"auto","uuid":"d7b9fe42-6116-466e-b0b5-bd83ff827a91","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知1138","type":"vmess","server":"planb.mojcn.com","port":16617,"cipher":"auto","uuid":"82e6295c-9db7-4601-ab15-054a5e6129f4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"0e3b7b2b2adaf5b7929ddd31a8489521.mobgslb.tbcache.com"}}}
+  - {"name":"未知1132","type":"vmess","server":"206.1.101.206","port":56452,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知1133","type":"vmess","server":"142.132.189.247","port":443,"cipher":"auto","uuid":"b1211a37-ac2b-4cd0-9f3d-732028caa184","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知1134","type":"vmess","server":"188.121.120.86","port":42143,"cipher":"auto","uuid":"874a6b6d-d569-4b64-b9a6-32d594e61325","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US400","type":"vmess","server":"104.21.7.133","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"US401","type":"vmess","server":"107.167.2.4","port":443,"cipher":"auto","uuid":"332774e5-9371-48bb-b518-1fe56c7268da","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/graphql","headers":{"host":"cg1c06.waimaojd.com"}}}
+  - {"name":"未知1135","type":"vmess","server":"157.148.7.55","port":50011,"cipher":"auto","uuid":"1b30f413-2865-4d40-9146-4207778718cd","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知1136","type":"vmess","server":"mci.mosi.mosipro.ml","port":443,"cipher":"auto","uuid":"3f197280-7b21-4f39-b763-4bb004e8021f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/speedtest","headers":{"host":"Dusseldorf.kotick.site"}}}
+  - {"name":"未知1137","type":"vmess","server":"206.245.166.132","port":34204,"cipher":"auto","uuid":"320f09d5-f8f7-4de5-9774-217ef1d2fdc5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知1138","type":"vmess","server":"ovhpok.goalir.co.uk","port":2083,"cipher":"auto","uuid":"ff453627-5e7b-4943-8279-fc5f34bd3927","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知1139","type":"vmess","server":"economic.ip-static.com","port":5065,"cipher":"auto","uuid":"8eadd43d-388c-4436-a9d7-c6a1c5fd9ddb","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知1140","type":"vmess","server":"109.70.74.202","port":51018,"cipher":"auto","uuid":"25987409-b779-47e2-a475-3bfbfa54f55b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
 
 proxy-groups:
   - name: 🚀 节点选择
@@ -25,12 +30,17 @@ proxy-groups:
     proxies:
       - ♻️ 自动选择
       - DIRECT
+      - 未知1132
       - 未知1133
       - 未知1134
+      - US400
+      - US401
       - 未知1135
       - 未知1136
       - 未知1137
       - 未知1138
+      - 未知1139
+      - 未知1140
 
   - name: ♻️ 自动选择
     type: url-test
@@ -38,12 +48,17 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
+      - 未知1132
       - 未知1133
       - 未知1134
+      - US400
+      - US401
       - 未知1135
       - 未知1136
       - 未知1137
       - 未知1138
+      - 未知1139
+      - 未知1140
 
   - name: 🌍 国外媒体
     type: select
@@ -51,48 +66,68 @@ proxy-groups:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
+      - 未知1132
       - 未知1133
       - 未知1134
+      - US400
+      - US401
       - 未知1135
       - 未知1136
       - 未知1137
       - 未知1138
+      - 未知1139
+      - 未知1140
 
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
+      - 未知1132
       - 未知1133
       - 未知1134
+      - US400
+      - US401
       - 未知1135
       - 未知1136
       - 未知1137
       - 未知1138
+      - 未知1139
+      - 未知1140
 
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
+      - 未知1132
       - 未知1133
       - 未知1134
+      - US400
+      - US401
       - 未知1135
       - 未知1136
       - 未知1137
       - 未知1138
+      - 未知1139
+      - 未知1140
 
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
+      - 未知1132
       - 未知1133
       - 未知1134
+      - US400
+      - US401
       - 未知1135
       - 未知1136
       - 未知1137
       - 未知1138
+      - 未知1139
+      - 未知1140
 
   - name: 🎯 全球直连
     type: select
@@ -116,12 +151,17 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
+      - 未知1132
       - 未知1133
       - 未知1134
+      - US400
+      - US401
       - 未知1135
       - 未知1136
       - 未知1137
       - 未知1138
+      - 未知1139
+      - 未知1140
 
 
 rules:
