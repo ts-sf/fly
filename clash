@@ -2,9 +2,9 @@
 ####################################
 # 创建者: https://github.com/ts-sf/fly
 # 客户端: Clash
-# 创建时间: 2026-12-25 00:11:39
+# 创建时间: 2026-12-25 05:49:30
 # 使用模版: V2RaySE 默认模版
-# 节点数量：8
+# 节点数量：11
 ####################################
 #
 mixed-port: 7890
@@ -12,14 +12,17 @@ allow-lan: true
 log-level: info
 external-controller: 0.0.0.0:9090
 proxies:
-  - {"name":"未知60 33.1MB/s","type":"vmess","server":"216.106.187.137","port":443,"cipher":"auto","uuid":"ee716238-0808-4db5-a6be-145dab475114","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/linkvws","headers":{"host":"avgobeat.org"}}}
-  - {"name":"US63 86.1MB/s","type":"vmess","server":"cf.090227.xyz","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
-  - {"name":"未知410 54.7MB/s","type":"vmess","server":"38.110.1.246","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知735 2.1MB/s","type":"vmess","server":"38.91.107.49","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US230 3.7KB/s","type":"vmess","server":"104.24.200.94","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知1034 88.7KB/s","type":"vmess","server":"188.114.97.3","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知1043 1.2MB/s","type":"trojan","server":"sclass-c2.catcat321.com","port":20003,"alterId":0,"tls":true,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","sni":"hk.catxstar.com","skip-cert-verify":true,"network":"tcp","udp":true}
-  - {"name":"US353 41.8MB/s","type":"vmess","server":"107.172.18.132","port":52080,"cipher":"auto","uuid":"2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知40 6.8MB/s","type":"vmess","server":"169.197.142.22","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"raw"}
+  - {"name":"未知331 3.7MB/s","type":"vmess","server":"216.106.187.137","port":443,"cipher":"auto","uuid":"ee716238-0808-4db5-a6be-145dab475114","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/linkvws","headers":{"host":"avgobeat.org"}}}
+  - {"name":"未知439 23.4MB/s","type":"vmess","server":"38.110.1.246","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知486 1.4MB/s","type":"vmess","server":"149.88.23.207","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US218 185.0KB/s","type":"vmess","server":"cf.090227.xyz","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"未知737 10.6MB/s","type":"vmess","server":"134.195.196.211","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知812 806.1KB/s","type":"vmess","server":"38.91.107.49","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知1040 2.7MB/s","type":"vmess","server":"178.105.180.142","port":4443,"cipher":"auto","uuid":"b99e21ea-def6-4645-ae5b-a304f906f32b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US319 22.3MB/s","type":"vmess","server":"107.172.18.132","port":52080,"cipher":"auto","uuid":"2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US330 7.9KB/s","type":"vmess","server":"104.17.0.1","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"🇯🇵JP日本 2.8MB/s","type":"trojan","server":"sclass-c2.catcat321.com","port":20003,"alterId":0,"tls":true,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","sni":"hk.catxstar.com","skip-cert-verify":true,"udp":true}
 
 proxy-groups:
   - name: 🚀 节点选择
@@ -27,14 +30,17 @@ proxy-groups:
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - 未知60 33.1MB/s
-      - US63 86.1MB/s
-      - 未知410 54.7MB/s
-      - 未知735 2.1MB/s
-      - US230 3.7KB/s
-      - 未知1034 88.7KB/s
-      - 未知1043 1.2MB/s
-      - US353 41.8MB/s
+      - 未知40 6.8MB/s
+      - 未知331 3.7MB/s
+      - 未知439 23.4MB/s
+      - 未知486 1.4MB/s
+      - US218 185.0KB/s
+      - 未知737 10.6MB/s
+      - 未知812 806.1KB/s
+      - 未知1040 2.7MB/s
+      - US319 22.3MB/s
+      - US330 7.9KB/s
+      - 🇯🇵JP日本 2.8MB/s
 
   - name: ♻️ 自动选择
     type: url-test
@@ -42,14 +48,17 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - 未知60 33.1MB/s
-      - US63 86.1MB/s
-      - 未知410 54.7MB/s
-      - 未知735 2.1MB/s
-      - US230 3.7KB/s
-      - 未知1034 88.7KB/s
-      - 未知1043 1.2MB/s
-      - US353 41.8MB/s
+      - 未知40 6.8MB/s
+      - 未知331 3.7MB/s
+      - 未知439 23.4MB/s
+      - 未知486 1.4MB/s
+      - US218 185.0KB/s
+      - 未知737 10.6MB/s
+      - 未知812 806.1KB/s
+      - 未知1040 2.7MB/s
+      - US319 22.3MB/s
+      - US330 7.9KB/s
+      - 🇯🇵JP日本 2.8MB/s
 
   - name: 🌍 国外媒体
     type: select
@@ -57,56 +66,68 @@ proxy-groups:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 未知60 33.1MB/s
-      - US63 86.1MB/s
-      - 未知410 54.7MB/s
-      - 未知735 2.1MB/s
-      - US230 3.7KB/s
-      - 未知1034 88.7KB/s
-      - 未知1043 1.2MB/s
-      - US353 41.8MB/s
+      - 未知40 6.8MB/s
+      - 未知331 3.7MB/s
+      - 未知439 23.4MB/s
+      - 未知486 1.4MB/s
+      - US218 185.0KB/s
+      - 未知737 10.6MB/s
+      - 未知812 806.1KB/s
+      - 未知1040 2.7MB/s
+      - US319 22.3MB/s
+      - US330 7.9KB/s
+      - 🇯🇵JP日本 2.8MB/s
 
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 未知60 33.1MB/s
-      - US63 86.1MB/s
-      - 未知410 54.7MB/s
-      - 未知735 2.1MB/s
-      - US230 3.7KB/s
-      - 未知1034 88.7KB/s
-      - 未知1043 1.2MB/s
-      - US353 41.8MB/s
+      - 未知40 6.8MB/s
+      - 未知331 3.7MB/s
+      - 未知439 23.4MB/s
+      - 未知486 1.4MB/s
+      - US218 185.0KB/s
+      - 未知737 10.6MB/s
+      - 未知812 806.1KB/s
+      - 未知1040 2.7MB/s
+      - US319 22.3MB/s
+      - US330 7.9KB/s
+      - 🇯🇵JP日本 2.8MB/s
 
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - 未知60 33.1MB/s
-      - US63 86.1MB/s
-      - 未知410 54.7MB/s
-      - 未知735 2.1MB/s
-      - US230 3.7KB/s
-      - 未知1034 88.7KB/s
-      - 未知1043 1.2MB/s
-      - US353 41.8MB/s
+      - 未知40 6.8MB/s
+      - 未知331 3.7MB/s
+      - 未知439 23.4MB/s
+      - 未知486 1.4MB/s
+      - US218 185.0KB/s
+      - 未知737 10.6MB/s
+      - 未知812 806.1KB/s
+      - 未知1040 2.7MB/s
+      - US319 22.3MB/s
+      - US330 7.9KB/s
+      - 🇯🇵JP日本 2.8MB/s
 
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 未知60 33.1MB/s
-      - US63 86.1MB/s
-      - 未知410 54.7MB/s
-      - 未知735 2.1MB/s
-      - US230 3.7KB/s
-      - 未知1034 88.7KB/s
-      - 未知1043 1.2MB/s
-      - US353 41.8MB/s
+      - 未知40 6.8MB/s
+      - 未知331 3.7MB/s
+      - 未知439 23.4MB/s
+      - 未知486 1.4MB/s
+      - US218 185.0KB/s
+      - 未知737 10.6MB/s
+      - 未知812 806.1KB/s
+      - 未知1040 2.7MB/s
+      - US319 22.3MB/s
+      - US330 7.9KB/s
+      - 🇯🇵JP日本 2.8MB/s
 
   - name: 🎯 全球直连
     type: select
@@ -130,14 +151,17 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 未知60 33.1MB/s
-      - US63 86.1MB/s
-      - 未知410 54.7MB/s
-      - 未知735 2.1MB/s
-      - US230 3.7KB/s
-      - 未知1034 88.7KB/s
-      - 未知1043 1.2MB/s
-      - US353 41.8MB/s
+      - 未知40 6.8MB/s
+      - 未知331 3.7MB/s
+      - 未知439 23.4MB/s
+      - 未知486 1.4MB/s
+      - US218 185.0KB/s
+      - 未知737 10.6MB/s
+      - 未知812 806.1KB/s
+      - 未知1040 2.7MB/s
+      - US319 22.3MB/s
+      - US330 7.9KB/s
+      - 🇯🇵JP日本 2.8MB/s
 
 
 rules:
